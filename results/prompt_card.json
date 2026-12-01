@@ -1,0 +1,13 @@
+{
+  "name": "northwind-support-qa",
+  "version": "1.0.0",
+  "instruction": "v2-reason",
+  "instruction_text": "First list the relevant facts from the documents, then answer. Answer only using the documents. If the documents do not contain the answer, say: I don't know. Answer with just the value.",
+  "n_shots": 0,
+  "demos": [],
+  "dev_accuracy": 0.8462,
+  "test_accuracy": 0.8182,
+  "baseline_test_accuracy": 0.6364,
+  "avg_total_tokens_per_question": 59.8,
+  "abstention_recall_test": 1.0
+}

@@ -1,0 +1,262 @@
+{
+  "corpus": {
+    "docs": 12,
+    "sentences": 44
+  },
+  "eval_set": {
+    "n": 36,
+    "train": 12,
+    "dev": 13,
+    "test": 11
+  },
+  "bootstrap": {
+    "demos": [
+      "How much does the Starter plan cost per month?",
+      "How much does the Growth plan cost per month?",
+      "How many API requests per day does the Starter plan allow?",
+      "How many API requests per day does the Growth plan allow?"
+    ],
+    "n_bootstrapped": 4,
+    "n_gold": 0
+  },
+  "baseline": {
+    "config": {
+      "instruction": "v0-plain",
+      "n_shots": 0
+    },
+    "train": {
+      "n": 12,
+      "accuracy": 0.6667,
+      "answerable_accuracy": 0.8,
+      "abstention_recall": 0.0,
+      "format_compliance": 0.0,
+      "avg_input_tokens": 18.8,
+      "avg_total_tokens": 29.5,
+      "median_latency_ms": 0.082,
+      "by_type_accuracy": {
+        "comparison": 0.6667,
+        "factual": 1.0,
+        "multi-hop": 0.5,
+        "unanswerable": 0.0
+      },
+      "by_type_n": {
+        "comparison": 3,
+        "factual": 5,
+        "multi-hop": 2,
+        "unanswerable": 2
+      }
+    },
+    "dev": {
+      "n": 13,
+      "accuracy": 0.4615,
+      "answerable_accuracy": 0.6,
+      "abstention_recall": 0.0,
+      "format_compliance": 0.2308,
+      "avg_input_tokens": 17.7,
+      "avg_total_tokens": 28.0,
+      "median_latency_ms": 0.07,
+      "by_type_accuracy": {
+        "comparison": 0.6667,
+        "factual": 0.75,
+        "multi-hop": 0.3333,
+        "unanswerable": 0.0
+      },
+      "by_type_n": {
+        "comparison": 3,
+        "factual": 4,
+        "multi-hop": 3,
+        "unanswerable": 3
+      }
+    },
+    "test": {
+      "n": 11,
+      "accuracy": 0.6364,
+      "answerable_accuracy": 0.7778,
+      "abstention_recall": 0.0,
+      "format_compliance": 0.0,
+      "avg_input_tokens": 18.7,
+      "avg_total_tokens": 32.3,
+      "median_latency_ms": 0.074,
+      "by_type_accuracy": {
+        "comparison": 1.0,
+        "factual": 1.0,
+        "multi-hop": 0.3333,
+        "unanswerable": 0.0
+      },
+      "by_type_n": {
+        "comparison": 2,
+        "factual": 4,
+        "multi-hop": 3,
+        "unanswerable": 2
+      }
+    },
+    "test_cost_usd": 0.002005
+  },
+  "search": [
+    {
+      "instruction": "v2-reason",
+      "n_shots": 0,
+      "accuracy": 0.8462,
+      "format_compliance": 0.8462,
+      "avg_total_tokens": 58.6,
+      "abstention_recall": 1.0,
+      "answerable_accuracy": 0.8
+    },
+    {
+      "instruction": "v3-detailed",
+      "n_shots": 0,
+      "accuracy": 0.8462,
+      "format_compliance": 0.8462,
+      "avg_total_tokens": 82.4,
+      "abstention_recall": 1.0,
+      "answerable_accuracy": 0.8
+    },
+    {
+      "instruction": "v2-reason",
+      "n_shots": 2,
+      "accuracy": 0.8462,
+      "format_compliance": 0.8462,
+      "avg_total_tokens": 90.4,
+      "abstention_recall": 1.0,
+      "answerable_accuracy": 0.8
+    },
+    {
+      "instruction": "v3-detailed",
+      "n_shots": 2,
+      "accuracy": 0.8462,
+      "format_compliance": 0.8462,
+      "avg_total_tokens": 114.4,
+      "abstention_recall": 1.0,
+      "answerable_accuracy": 0.8
+    },
+    {
+      "instruction": "v2-reason",
+      "n_shots": 4,
+      "accuracy": 0.8462,
+      "format_compliance": 0.8462,
+      "avg_total_tokens": 127.6,
+      "abstention_recall": 1.0,
+      "answerable_accuracy": 0.8
+    },
+    {
+      "instruction": "v3-detailed",
+      "n_shots": 4,
+      "accuracy": 0.8462,
+      "format_compliance": 0.8462,
+      "avg_total_tokens": 151.6,
+      "abstention_recall": 1.0,
+      "answerable_accuracy": 0.8
+    },
+    {
+      "instruction": "v1-strict",
+      "n_shots": 0,
+      "accuracy": 0.6923,
+      "format_compliance": 0.6923,
+      "avg_total_tokens": 47.0,
+      "abstention_recall": 1.0,
+      "answerable_accuracy": 0.6
+    },
+    {
+      "instruction": "v1-strict",
+      "n_shots": 2,
+      "accuracy": 0.6923,
+      "format_compliance": 0.6923,
+      "avg_total_tokens": 78.5,
+      "abstention_recall": 1.0,
+      "answerable_accuracy": 0.6
+    },
+    {
+      "instruction": "v1-strict",
+      "n_shots": 4,
+      "accuracy": 0.6923,
+      "format_compliance": 0.6923,
+      "avg_total_tokens": 116.0,
+      "abstention_recall": 1.0,
+      "answerable_accuracy": 0.6
+    },
+    {
+      "instruction": "v0-plain",
+      "n_shots": 2,
+      "accuracy": 0.4615,
+      "format_compliance": 0.4615,
+      "avg_total_tokens": 54.2,
+      "abstention_recall": 0.0,
+      "answerable_accuracy": 0.6
+    },
+    {
+      "instruction": "v0-plain",
+      "n_shots": 4,
+      "accuracy": 0.4615,
+      "format_compliance": 0.4615,
+      "avg_total_tokens": 91.2,
+      "abstention_recall": 0.0,
+      "answerable_accuracy": 0.6
+    },
+    {
+      "instruction": "v0-plain",
+      "n_shots": 0,
+      "accuracy": 0.4615,
+      "format_compliance": 0.2308,
+      "avg_total_tokens": 28.0,
+      "abstention_recall": 0.0,
+      "answerable_accuracy": 0.6
+    }
+  ],
+  "winner": {
+    "config": {
+      "instruction": "v2-reason",
+      "instruction_text": "First list the relevant facts from the documents, then answer. Answer only using the documents. If the documents do not contain the answer, say: I don't know. Answer with just the value.",
+      "n_shots": 0,
+      "demos": []
+    },
+    "dev": {
+      "n": 13,
+      "accuracy": 0.8462,
+      "answerable_accuracy": 0.8,
+      "abstention_recall": 1.0,
+      "format_compliance": 0.8462,
+      "avg_input_tokens": 56.4,
+      "avg_total_tokens": 58.6,
+      "median_latency_ms": 0.077,
+      "by_type_accuracy": {
+        "comparison": 0.6667,
+        "factual": 1.0,
+        "multi-hop": 0.6667,
+        "unanswerable": 1.0
+      },
+      "by_type_n": {
+        "comparison": 3,
+        "factual": 4,
+        "multi-hop": 3,
+        "unanswerable": 3
+      }
+    },
+    "test": {
+      "n": 11,
+      "accuracy": 0.8182,
+      "answerable_accuracy": 0.7778,
+      "abstention_recall": 1.0,
+      "format_compliance": 0.8182,
+      "avg_input_tokens": 57.5,
+      "avg_total_tokens": 59.8,
+      "median_latency_ms": 0.075,
+      "by_type_accuracy": {
+        "comparison": 1.0,
+        "factual": 1.0,
+        "multi-hop": 0.3333,
+        "unanswerable": 1.0
+      },
+      "by_type_n": {
+        "comparison": 2,
+        "factual": 4,
+        "multi-hop": 3,
+        "unanswerable": 2
+      }
+    },
+    "test_cost_usd": 0.00184
+  },
+  "assumed_pricing_usd_per_mtok": {
+    "input": 2.5,
+    "output": 10.0
+  }
+}

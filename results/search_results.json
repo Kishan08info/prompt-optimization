@@ -1,0 +1,110 @@
+[
+  {
+    "instruction": "v2-reason",
+    "n_shots": 0,
+    "accuracy": 0.8462,
+    "format_compliance": 0.8462,
+    "avg_total_tokens": 58.6,
+    "abstention_recall": 1.0,
+    "answerable_accuracy": 0.8
+  },
+  {
+    "instruction": "v3-detailed",
+    "n_shots": 0,
+    "accuracy": 0.8462,
+    "format_compliance": 0.8462,
+    "avg_total_tokens": 82.4,
+    "abstention_recall": 1.0,
+    "answerable_accuracy": 0.8
+  },
+  {
+    "instruction": "v2-reason",
+    "n_shots": 2,
+    "accuracy": 0.8462,
+    "format_compliance": 0.8462,
+    "avg_total_tokens": 90.4,
+    "abstention_recall": 1.0,
+    "answerable_accuracy": 0.8
+  },
+  {
+    "instruction": "v3-detailed",
+    "n_shots": 2,
+    "accuracy": 0.8462,
+    "format_compliance": 0.8462,
+    "avg_total_tokens": 114.4,
+    "abstention_recall": 1.0,
+    "answerable_accuracy": 0.8
+  },
+  {
+    "instruction": "v2-reason",
+    "n_shots": 4,
+    "accuracy": 0.8462,
+    "format_compliance": 0.8462,
+    "avg_total_tokens": 127.6,
+    "abstention_recall": 1.0,
+    "answerable_accuracy": 0.8
+  },
+  {
+    "instruction": "v3-detailed",
+    "n_shots": 4,
+    "accuracy": 0.8462,
+    "format_compliance": 0.8462,
+    "avg_total_tokens": 151.6,
+    "abstention_recall": 1.0,
+    "answerable_accuracy": 0.8
+  },
+  {
+    "instruction": "v1-strict",
+    "n_shots": 0,
+    "accuracy": 0.6923,
+    "format_compliance": 0.6923,
+    "avg_total_tokens": 47.0,
+    "abstention_recall": 1.0,
+    "answerable_accuracy": 0.6
+  },
+  {
+    "instruction": "v1-strict",
+    "n_shots": 2,
+    "accuracy": 0.6923,
+    "format_compliance": 0.6923,
+    "avg_total_tokens": 78.5,
+    "abstention_recall": 1.0,
+    "answerable_accuracy": 0.6
+  },
+  {
+    "instruction": "v1-strict",
+    "n_shots": 4,
+    "accuracy": 0.6923,
+    "format_compliance": 0.6923,
+    "avg_total_tokens": 116.0,
+    "abstention_recall": 1.0,
+    "answerable_accuracy": 0.6
+  },
+  {
+    "instruction": "v0-plain",
+    "n_shots": 2,
+    "accuracy": 0.4615,
+    "format_compliance": 0.4615,
+    "avg_total_tokens": 54.2,
+    "abstention_recall": 0.0,
+    "answerable_accuracy": 0.6
+  },
+  {
+    "instruction": "v0-plain",
+    "n_shots": 4,
+    "accuracy": 0.4615,
+    "format_compliance": 0.4615,
+    "avg_total_tokens": 91.2,
+    "abstention_recall": 0.0,
+    "answerable_accuracy": 0.6
+  },
+  {
+    "instruction": "v0-plain",
+    "n_shots": 0,
+    "accuracy": 0.4615,
+    "format_compliance": 0.2308,
+    "avg_total_tokens": 28.0,
+    "abstention_recall": 0.0,
+    "answerable_accuracy": 0.6
+  }
+]
